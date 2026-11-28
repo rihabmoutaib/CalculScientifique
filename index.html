@@ -1,0 +1,83 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <title>Calculatrice Scientifique</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <main>
+        <section class="calculatrice">
+        <h1>Calculatrice Scientifique</h1>
+            <!-- En-tête et écran -->
+            
+            <div class="zone-ecran">
+                <input type="text" id="ecran" readonly placeholder="0">
+            </div>
+
+            <!-- Bloc des touches scientifiques principales -->
+            <div class="ligne">
+                <button type="button" onclick="ajouter('(')" class="btn-sci">(</button>
+                <button type="button" onclick="ajouter(')')" class="btn-sci">)</button>
+                <button type="button" onclick="ajouter('²')" class="btn-sci">x²</button>
+                <button type="button" onclick="ajouter('³')" class="btn-sci">x³</button>
+                <button type="button" onclick="ajouter('^')" class="btn-sci">xʸ</button>
+            </div>
+
+            <div class="ligne">
+                <button type="button" onclick="ajouter('exp(')" class="btn-sci">eˣ</button>
+                <button type="button" onclick="ajouter('10^(')" class="btn-sci">10ˣ</button>
+                <button type="button" onclick="ajouter('1/(')" class="btn-sci">1/x</button>
+                <button type="button" onclick="ajouter('√(')" class="btn-sci">√x</button>
+                <button type="button" onclick="ajouter('!')" class="btn-sci">x!</button>
+            </div>
+
+            <div class="ligne">
+                <button type="button" onclick="ajouter('ln(')" class="btn-sci">ln</button>
+                <button type="button" onclick="ajouter('log(')" class="btn-sci">log</button>
+                <button type="button" onclick="ajouter('sin(')" class="btn-sci">sin</button>
+                <button type="button" onclick="ajouter('cos(')" class="btn-sci">cos</button>
+                <button type="button" onclick="ajouter('tan(')" class="btn-sci">tan</button>
+            </div>
+
+            <div class="ligne">
+                <button type="button" onclick="ajouter('π')" class="btn-sci">π</button>
+                <button type="button" onclick="effacerTout()" class="btn-gris">AC</button>
+                <button type="button" onclick="changerSigne()" class="btn-gris">+/-</button>
+                <button type="button" onclick="ajouter('%')" class="btn-gris">%</button>
+                <button type="button" onclick="ajouter('/')" class="btn-orange">÷</button>
+            </div>
+
+            <!-- Bloc des chiffres et opérateurs principaux -->
+            <div class="ligne">
+                <button type="button" onclick="ajouter('7')" class="btn-num">7</button>
+                <button type="button" onclick="ajouter('8')" class="btn-num">8</button>
+                <button type="button" onclick="ajouter('9')" class="btn-num">9</button>
+                <button type="button" onclick="ajouter('*')" class="btn-orange">×</button>
+            </div>
+
+            <div class="ligne">
+                <button type="button" onclick="ajouter('4')" class="btn-num">4</button>
+                <button type="button" onclick="ajouter('5')" class="btn-num">5</button>
+                <button type="button" onclick="ajouter('6')" class="btn-num">6</button>
+                <button type="button" onclick="ajouter('-')" class="btn-orange">-</button>
+            </div>
+
+            <div class="ligne">
+                <button type="button" onclick="ajouter('1')" class="btn-num">1</button>
+                <button type="button" onclick="ajouter('2')" class="btn-num">2</button>
+                <button type="button" onclick="ajouter('3')" class="btn-num">3</button>
+                <button type="button" onclick="ajouter('+')" class="btn-orange">+</button>
+            </div>
+
+            <div class="ligne">
+                <button type="button" onclick="ajouter('0')" class="btn-num btn-zero">0</button>
+                <button type="button" onclick="ajouter('.')" class="btn-num">,</button>
+                <button type="button" onclick="calculer()" class="btn-orange">=</button>
+            </div>
+        </section>
+    </main>
+
+    <script src="script.js"></script>
+</body>
+</html>

@@ -1,0 +1,109 @@
+/* Style général de la page */
+body {
+    background-color: lightblue;
+    font-family: Arial, sans-serif;
+    color: white;
+}
+
+/* Boîtier principal de la calculatrice scientifique */
+.calculatrice {
+    width: 390px;
+    background-color: black;
+    border: 2px solid gray;
+    padding: 16px;
+    margin: 25px auto;
+}
+
+/* Titre de la calculatrice */
+h1 {
+    font-size: 18px;
+    text-align: center;
+    color: white;
+    margin-top: 0;
+    margin-bottom: 12px;
+}
+
+/* Zone de l'écran d'affichage */
+.zone-ecran {
+    margin-bottom: 14px;
+}
+
+#ecran {
+    width: 96%;
+    padding: 8px;
+    font-size: 24px;
+    text-align: right;
+    background-color: lightyellow;
+    color: black;
+    border: 1px solid gray;
+}
+
+/* Lignes de touches */
+.ligne {
+    margin-bottom: 8px;
+    text-align: center;
+}
+
+/* Style commun à tous les boutons */
+button {
+    padding: 11px 0;
+    margin: 2px;
+    font-size: 15px;
+    font-weight: bold;
+    border: none;
+    cursor: pointer;
+}
+
+/* Touches scientifiques foncées */
+.btn-sci {
+    width: 68px;
+    background-color: navy;
+    color: white;
+}
+
+.btn-sci:hover {
+    background-color: blue;
+}
+
+/* Touches AC, +/- et % */
+.btn-gris {
+    width: 68px;
+    background-color: gray;
+    color: white;
+}
+
+.btn-gris:hover {
+    background-color: silver;
+    color: black;
+}
+
+/* Touches numériques (0 à 9 et virgule) */
+.btn-num {
+    width: 86px;
+    background-color: navy;
+    color: white;
+}
+
+.btn-num:hover {
+    background-color: blue;
+}
+
+.btn-zero {
+    width: 178px;
+}
+
+/* Touches d'opérations principales et égale */
+.btn-orange {
+    width: 86px;
+    background-color: orange;
+    color: white;
+}
+
+.btn-orange:hover {
+    background-color: darkorange;
+}
+
+/* Ajustement de la largeur de ÷ sur la ligne de 5 boutons */
+.ligne .btn-orange {
+    width: 68px;
+}
